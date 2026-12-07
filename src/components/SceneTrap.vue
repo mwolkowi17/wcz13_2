@@ -25,12 +25,12 @@ onMounted(() => {
     trapWidok.value.focus();
   }
   soundTrap = new Audio(new URL(props.soundOfTrap, import.meta.url).href);
-  console.log(props.soundOfTrap);
+  //console.log(props.soundOfTrap);
 });
 
 function koniecPulapki() {
   // Emit the event to notify the parent component that the trap has ended
-  console.log("Koniec pulapki");
+  //console.log("Koniec pulapki");
 }
 
 function playSoundTrap() {

@@ -67,7 +67,7 @@ function changeInstrukcjaFocusOn() {
 }
 
 function change_level_one_choise() {
-  console.log("wybrano level 1");
+  //console.log("wybrano level 1");
   if_end_scene_level_one.value = false;
   if_loose_after_level_one.value = false;
   if_level_one_choise.value = false;
@@ -79,7 +79,7 @@ function change_level_one_choise() {
 function change_level_one_choiseFocusOn() {
   ifMain1FocusOn.value = true;
   setTimeout(() => {
-    console.log("wybrano level 1");
+    //console.log("wybrano level 1");
     if_end_scene_level_one.value = false;
     if_loose_after_level_one.value = false;
     if_level_one_choise.value = false;
@@ -90,7 +90,7 @@ function change_level_one_choiseFocusOn() {
 }
 
 function change_level_two_choise() {
-  console.log("wybrano poziom 2");
+  //console.log("wybrano poziom 2");
   if_level_one_choise.value = false;
   if_level_two_choise.value = false;
   if_main1.value = false;
@@ -100,7 +100,7 @@ function change_level_two_choise() {
 function change_level_two_choise_focus() {
   ifMain2FocusOn.value = true;
   setTimeout(() => {
-    console.log("wybrano poziom 2 focus");
+    //console.log("wybrano poziom 2 focus");
     if_level_one_choise.value = false;
     if_level_two_choise.value = false;
     if_main1.value = false;
@@ -176,7 +176,7 @@ function loose_after_level_one_focus() {
 
 function graj_dalej_po_scenie1() {
   ifInFocusGlobal.value = false;
-  console.log("graj_dalej_po_scenie1");
+  //console.log("graj_dalej_po_scenie1");
   if_main1.value = false;
   if_end_scene_level_one.value = false;
   if_level_two_choise.value = true;
@@ -185,7 +185,7 @@ function graj_dalej_po_scenie1() {
 function graj_dalej_po_scenie1_focus() {
   ifLevelTwoChoiseFocusOn.value = true;
   setTimeout(() => {
-    console.log("graj_dalej_po_scenie1 focus");
+    //console.log("graj_dalej_po_scenie1 focus");
     if_main1.value = false;
     if_end_scene_level_one.value = false;
     if_level_two_choise.value = true;
@@ -193,7 +193,7 @@ function graj_dalej_po_scenie1_focus() {
 }
 
 function graj_jeszcze_raz() {
-  console.log("graj_jeszcze_raz");
+  //console.log("graj_jeszcze_raz");
   if_loose.value = false;
   if_win.value = false;
   if_main1.value = false;
@@ -204,7 +204,7 @@ function graj_jeszcze_raz() {
 function graj_jeszcze_raz_focus() {
   ifLevelTwoChoiseFocusOn.value = true;
   setTimeout(() => {
-    console.log("graj_jeszcze_raz_focus");
+    //console.log("graj_jeszcze_raz_focus");
     if_loose.value = false;
     if_win.value = false;
     if_main1.value = false;
@@ -214,7 +214,7 @@ function graj_jeszcze_raz_focus() {
 }
 
 function graj_jeszcze_raz_po_scenie1() {
-  console.log("graj_jeszcze_raz po scenie1");
+  //console.log("graj_jeszcze_raz po scenie1");
   if_loose_after_level_one.value = false;
   if_end_scene_level_one.value = false;
   if_win.value = false;
@@ -236,7 +236,7 @@ function graj_jeszcze_raz_po_scenie1_focus() {
 }
 
 function koniec_gry() {
-  console.log("koniec_gry");
+  //console.log("koniec_gry");
   if_loose.value = false;
   if_win.value = false;
   if_main1.value = false;
@@ -249,12 +249,12 @@ function koniec_gry() {
 
 function odejmiGwiazdkeEtap2() {
   starsInLevel2.value = starsInLevel2.value - 1;
-  console.log(starsInLevel2.value);
+  //console.log(starsInLevel2.value);
 }
 
 function resetGwiazdekEtap2() {
   starsInLevel2.value = 4;
-  console.log(starsInLevel2.value);
+  //console.log(starsInLevel2.value);
 }
 
 // preload images

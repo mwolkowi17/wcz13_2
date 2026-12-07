@@ -50,7 +50,7 @@ export class metodyPomocnicze {
 
   static pokazTekstPulapki(krokNaPlanszy) {
     if (krokNaPlanszy === 3) {
-      console.log("pułapka 1");
+      //console.log("pułapka 1");
       return [
         "Niespodzianka!",
         "Idziesz jedno pole do przodu.",
@@ -58,7 +58,7 @@ export class metodyPomocnicze {
       ];
     }
     if (krokNaPlanszy === 6) {
-      console.log("pułapka 2");
+      //console.log("pułapka 2");
       return ["Zasadzka!", "Cofasz się o dwa pola.", "../assets/lektor/3.mp3"];
     }
     if (krokNaPlanszy === 8) {
